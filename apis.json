@@ -50,6 +50,15 @@
     { "name": "OpenFDA", "category": "data", "auth": "no", "url": "https://open.fda.gov/apis", "example": "https://api.fda.gov/drug/label.json?limit=1", "description": "美国 FDA 药品、食品、医疗器械公开数据" },
     { "name": "PokéAPI", "category": "data", "auth": "no", "url": "https://pokeapi.co", "example": "https://pokeapi.co/api/v2/pokemon/pikachu", "description": "宝可梦全量数据，学前端练手的经典项目数据源" },
     { "name": "Jikan 动漫", "category": "data", "auth": "no", "url": "https://jikan.moe", "example": "https://api.jikan.moe/v4/anime?q=进击的巨人", "description": "非官方 MyAnimeList 接口，动漫/漫画资料查询" },
-    { "name": "Rick and Morty API", "category": "data", "auth": "no", "url": "https://rickandmortyapi.com", "example": "https://rickandmortyapi.com/api/character/1", "description": "《瑞克和莫蒂》角色/剧集数据，文档优秀适合教学" }
+    { "name": "Rick and Morty API", "category": "data", "auth": "no", "url": "https://rickandmortyapi.com", "example": "https://rickandmortyapi.com/api/character/1", "description": "《瑞克和莫蒂》角色/剧集数据，文档优秀适合教学" },
+    {
+      "name": "Melega Space 公共 API 目录",
+      "category": "finance",
+      "auth": "no",
+      "url": "https://melega.space/developers",
+      "example": "https://melega.space/api/public/platform/catalogue",
+      "description": "公开测试版的只读 Web3 数据接口目录，提供接口说明和访问规则。",
+      "note": "示例请求无需密钥。允许合理的非商业轮询，引用时须注明来源并附链接。"
+    }
   ]
 }
