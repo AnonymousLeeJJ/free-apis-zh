@@ -44,6 +44,7 @@
     { "name": "Numbers API", "category": "text", "auth": "no", "url": "https://numbersapi.com", "example": "https://numbersapi.com/42", "description": "关于数字、日期、年份的趣味冷知识" },
     { "name": "Frankfurter 汇率", "category": "finance", "auth": "no", "url": "https://www.frankfurter.app", "example": "https://api.frankfurter.app/latest?from=USD&to=CNY", "description": "免费汇率查询，数据源为欧洲央行，支持历史汇率" },
     { "name": "CoinGecko", "category": "finance", "auth": "no", "url": "https://www.coingecko.com/api/documentation", "example": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=cny", "description": "加密货币行情数据，免费档每分钟 30 次" },
+    { "name": "TronixRent", "category": "finance", "auth": "no", "url": "https://tronix.rent/zh/tron-energy-api", "example": "https://tronix.rent/v1/dashboard", "description": "免费查询波场（TRON）能量和带宽租赁报价，对比 USDT 转账直接燃烧 TRX 的预估成本。", "note": "查询无需密钥，租赁另行收费。请在服务端读取 result.economics.transfers，仅使用 ready 为 true 的报价。" },
     { "name": "DeepSeek API", "category": "ai", "auth": "key", "url": "https://platform.deepseek.com", "example": "", "description": "国产大模型 API，OpenAI 兼容格式，注册送额度，价格极低", "note": "国内 AI 开发首选之一" },
     { "name": "硅基流动 SiliconFlow", "category": "ai", "auth": "key", "url": "https://siliconflow.cn", "example": "", "description": "聚合多家开源大模型，部分小模型永久免费调用，注册送额度" },
     { "name": "NASA Open APIs", "category": "data", "auth": "key", "url": "https://api.nasa.gov", "example": "", "description": "每日天文图、火星照片、近地天体数据，用 DEMO_KEY 可直接体验" },
