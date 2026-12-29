@@ -50,6 +50,7 @@
     { "name": "OpenFDA", "category": "data", "auth": "no", "url": "https://open.fda.gov/apis", "example": "https://api.fda.gov/drug/label.json?limit=1", "description": "美国 FDA 药品、食品、医疗器械公开数据" },
     { "name": "PokéAPI", "category": "data", "auth": "no", "url": "https://pokeapi.co", "example": "https://pokeapi.co/api/v2/pokemon/pikachu", "description": "宝可梦全量数据，学前端练手的经典项目数据源" },
     { "name": "Jikan 动漫", "category": "data", "auth": "no", "url": "https://jikan.moe", "example": "https://api.jikan.moe/v4/anime?q=进击的巨人", "description": "非官方 MyAnimeList 接口，动漫/漫画资料查询" },
-    { "name": "Rick and Morty API", "category": "data", "auth": "no", "url": "https://rickandmortyapi.com", "example": "https://rickandmortyapi.com/api/character/1", "description": "《瑞克和莫蒂》角色/剧集数据，文档优秀适合教学" }
+    { "name": "Rick and Morty API", "category": "data", "auth": "no", "url": "https://rickandmortyapi.com", "example": "https://rickandmortyapi.com/api/character/1", "description": "《瑞克和莫蒂》角色/剧集数据，文档优秀适合教学" },
+    {"name": "Leadsets", "category": "data", "auth": "key", "url": "https://www.leadsets.ai/docs", "example": "", "description": "搜索 B2B 联系人和公司、补充联系人信息并验证工作邮箱；免费提供 1,000 次数据补充和 100 条搜索记录，无需绑定银行卡。", "note": "免费额度为一次性额度。API 地址：https://api.leadsets.ai/v1；需要在 Authorization 请求头中发送 Bearer API Key。"}
   ]
 }
