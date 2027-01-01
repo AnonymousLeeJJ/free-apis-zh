@@ -50,6 +50,7 @@
     { "name": "OpenFDA", "category": "data", "auth": "no", "url": "https://open.fda.gov/apis", "example": "https://api.fda.gov/drug/label.json?limit=1", "description": "美国 FDA 药品、食品、医疗器械公开数据" },
     { "name": "PokéAPI", "category": "data", "auth": "no", "url": "https://pokeapi.co", "example": "https://pokeapi.co/api/v2/pokemon/pikachu", "description": "宝可梦全量数据，学前端练手的经典项目数据源" },
     { "name": "Jikan 动漫", "category": "data", "auth": "no", "url": "https://jikan.moe", "example": "https://api.jikan.moe/v4/anime?q=进击的巨人", "description": "非官方 MyAnimeList 接口，动漫/漫画资料查询" },
+    { "name": "The Jobs API（美国职位免费示例）", "category": "data", "auth": "no", "url": "https://thejobsapi.com/docs", "example": "https://api.thejobsapi.com/v1/demo/jobs?limit=3", "description": "按城市、职位名称和远程办公条件搜索多国招聘信息，搭建招聘网站或设置职位提醒。可用每天更新的 500 条美国职位免费测试。", "note": "示例无需注册，复制下方链接即可查看 3 条职位及原文链接。完整的多国搜索需使用 API Key，受套餐额度限制。" },
     { "name": "Rick and Morty API", "category": "data", "auth": "no", "url": "https://rickandmortyapi.com", "example": "https://rickandmortyapi.com/api/character/1", "description": "《瑞克和莫蒂》角色/剧集数据，文档优秀适合教学" }
   ]
 }
